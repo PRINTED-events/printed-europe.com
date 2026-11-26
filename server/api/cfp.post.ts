@@ -69,7 +69,7 @@ const CONFIRMATION: Record<Language, Confirmation> = {
     text: (name, copy) => [
       `Hi ${name},`,
       '',
-      'thank you for applying as a speaker for the PRINTED World Conference 2027 on 21 and 22 May 2027. '
+      'thank you for applying as a speaker for the PRINTED World Conference 2027 on 22 and 23 May 2027. '
       + 'Your application reached us. We read every application and get back to you personally. '
       + 'Applications are open until 31 January 2027.',
       '',
@@ -89,7 +89,7 @@ const CONFIRMATION: Record<Language, Confirmation> = {
     text: (name, copy) => [
       `Hallo ${name},`,
       '',
-      'danke für deine Bewerbung als Speaker für die PRINTED World Conference 2027 am 21. und 22. Mai 2027. '
+      'danke für deine Bewerbung als Speaker für die PRINTED World Conference 2027 am 22. und 23. Mai 2027. '
       + 'Deine Bewerbung ist bei uns angekommen. Wir lesen jede Bewerbung und melden uns persönlich bei dir. '
       + 'Bewerbungen sind bis zum 31. Januar 2027 möglich.',
       '',

@@ -1,8 +1,8 @@
 title: Home
-description: PRINTED Hub and the PRINTED World Conference are where the 3D printing community comes home. Get ready for the PRINTED World Conference on 21 and 22 May 2027.
+description: PRINTED Hub and the PRINTED World Conference are where the 3D printing community comes home. Get ready for the PRINTED World Conference on 22 and 23 May 2027.
 seo:
   title: Welcome to the family – PRINTED World Conference 2027
-  description: Get ready for the PRINTED World Conference on 21 and 22 May 2027. Learn. Network. Create. – where the 3D printing community comes home.
+  description: Get ready for the PRINTED World Conference on 22 and 23 May 2027. Learn. Network. Create. – where the 3D printing community comes home.
 blocks:
   - component: AppLandingHeroFamily
     headline: Get ready for the PRINTED World Conference 2027
@@ -28,7 +28,7 @@ blocks:
         size: xl
     editions:
       - label: PRINTED World Conference
-        text: 21–22 May 2027 · New venue coming soon
+        text: 22–23 May 2027 · New venue coming soon
     badge:
       greeting: Hi, my name is
       names:
@@ -80,9 +80,9 @@ blocks:
     id: location
     headline: Location
     title: New venue coming soon
-    description: The PRINTED World Conference 2027 is moving to a new venue. We'll announce the location very soon. The dates stay the same.
+    description: The PRINTED World Conference 2027 is moving to a new venue and to the weekend of 22 and 23 May 2027. We'll announce the location very soon.
     items:
-      - 21 and 22 May 2027
+      - Saturday and Sunday, 22 and 23 May 2027
       - Venue to be announced shortly
     placeholder:
       icon: i-lucide-map-pin
@@ -186,7 +186,7 @@ blocks:
     title: Two gatherings. One family.
     description: Whether you join us on the Rhine or at the World Conference, you'll recognise the faces, the laughter and the feeling of being welcome.
     items:
-      - meta: 21–22 May 2027 · New venue coming soon
+      - meta: 22–23 May 2027 · New venue coming soon
         title: PRINTED World Conference
         description: The family gets international. Creators, educators and builders from all over the world meet for talks, panels and conversations that carry on long after the stage lights go out.
         image:

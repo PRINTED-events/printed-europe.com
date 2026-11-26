@@ -21,7 +21,7 @@
       "deadline": "Bewirb dich bis zum 31. Januar 2027.",
       "recording": "Unser eigenes Produktionsteam zeichnet jeden Talk auf. Die Aufnahme darfst du danach für deine eigenen Kanäle nutzen.",
       "reply": "Wir lesen jede Bewerbung und melden uns persönlich bei dir.",
-      "stage": "Die Talks finden am 21. und 22. Mai 2027 statt. Die neue Location geben wir sehr zeitnah bekannt."
+      "stage": "Die Talks finden am 22. und 23. Mai 2027 statt. Die neue Location geben wir sehr zeitnah bekannt."
     },
     "failed": {
       "description": "Bitte versuch es gleich noch einmal oder schreib uns an {email}.",
@@ -70,7 +70,7 @@
       "noConfirmation": "Deine Bewerbung ist bei uns angekommen, aber wir konnten dir keine Bestätigung schicken. Bitte prüf die E-Mail-Adresse, die du angegeben hast. Wir melden uns bei dir.",
       "title": "Danke, deine Bewerbung ist angekommen."
     },
-    "seoDescription": "Bewirb dich als Speaker für die PRINTED World Conference am 21. und 22. Mai 2027. Bewerbungsschluss: 31. Januar 2027.",
+    "seoDescription": "Bewirb dich als Speaker für die PRINTED World Conference am 22. und 23. Mai 2027. Bewerbungsschluss: 31. Januar 2027.",
     "seoTitle": "Call for Papers",
     "sponsor": {
       "needs-sponsor": {
@@ -249,7 +249,7 @@
       }
     },
     "comingSoon": {
-      "description": "Tickets für die PRINTED World Conference am 21. und 22. Mai 2027 sind noch nicht im Verkauf. Folge uns auf Social Media, dann erfährst du es zuerst.",
+      "description": "Tickets für die PRINTED World Conference am 22. und 23. Mai 2027 sind noch nicht im Verkauf. Folge uns auf Social Media, dann erfährst du es zuerst.",
       "title": "Der Ticketverkauf startet bald"
     },
     "description": "Sichere dir dein Ticket und sei beim Event dabei.",

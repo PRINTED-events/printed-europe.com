@@ -1,8 +1,8 @@
 title: Start
-description: PRINTED Hub und die PRINTED World Conference sind das Zuhause der 3D-Druck-Community. Mach dich bereit für die PRINTED World Conference am 21. und 22. Mai 2027.
+description: PRINTED Hub und die PRINTED World Conference sind das Zuhause der 3D-Druck-Community. Mach dich bereit für die PRINTED World Conference am 22. und 23. Mai 2027.
 seo:
   title: Welcome to the family – PRINTED World Conference 2027
-  description: Get ready for the PRINTED World Conference on 21 and 22 May 2027. Learn. Network. Create. – where the 3D printing community comes home.
+  description: Get ready for the PRINTED World Conference on 22 and 23 May 2027. Learn. Network. Create. – where the 3D printing community comes home.
 blocks:
   - component: AppLandingHeroFamily
     headline: Mach dich bereit für die PRINTED World Conference 2027
@@ -28,7 +28,7 @@ blocks:
         size: xl
     editions:
       - label: PRINTED World Conference
-        text: 21.–22. Mai 2027 · Neue Location folgt
+        text: 22.–23. Mai 2027 · Neue Location folgt
     badge:
       greeting: Hi, ich bin
       names:
@@ -80,9 +80,9 @@ blocks:
     id: location
     headline: Location
     title: Neue Location folgt in Kürze
-    description: Die PRINTED World Conference 2027 zieht in eine neue Location. Wo genau, geben wir sehr zeitnah bekannt. Der Termin bleibt.
+    description: Die PRINTED World Conference 2027 zieht in eine neue Location und findet neu am Wochenende vom 22. und 23. Mai 2027 statt. Wo genau, geben wir sehr zeitnah bekannt.
     items:
-      - 21. und 22. Mai 2027
+      - Samstag und Sonntag, 22. und 23. Mai 2027
       - Location wird in Kürze bekannt gegeben
     placeholder:
       icon: i-lucide-map-pin
@@ -186,7 +186,7 @@ blocks:
     title: Zwei Treffen. Eine Familie.
     description: Ob du am Rhein oder bei der World Conference dabei bist – du erkennst die Gesichter wieder, das Lachen und das Gefühl, willkommen zu sein.
     items:
-      - meta: 21.–22. Mai 2027 · Neue Location folgt
+      - meta: 22.–23. Mai 2027 · Neue Location folgt
         title: PRINTED World Conference
         description: Die Familie wird international. Creators, Lehrende und Entwickler aus der ganzen Welt treffen sich zu Talks, Panels und Gesprächen, die weitergehen, lange nachdem das Bühnenlicht aus ist.
         image:
