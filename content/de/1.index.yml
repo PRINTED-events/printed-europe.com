@@ -91,6 +91,15 @@ blocks:
       icon: i-lucide-map-pin
       title: Location-Wechsel
       text: Wir geben die neue Location sehr zeitnah bekannt. Folge uns auf Social Media oder melde dich für den Newsletter an, dann erfährst du es zuerst.
+  - component: AppLandingNewsletter
+    id: newsletter
+    headline: Newsletter
+    title: Bleib in der Familie.
+    description: News zu PRINTED per E-Mail, ein paar Mal im Jahr. Kein Spam, Abmeldung mit einem Klick.
+    items:
+      - Als Erste von der neuen Location, Tickets und Speakern erfahren
+      - Aufzeichnungen und Geschichten von vergangenen Events
+      - Aufrufe für Speaker, Workshops und Helfer
   - component: AppLandingPillars
     headline: Learn. Network. Create.
     title: Drei Worte. Ein Gefühl.
@@ -213,15 +222,6 @@ blocks:
             icon: i-lucide-calendar
             color: neutral
             variant: outline
-  - component: AppLandingNewsletter
-    id: newsletter
-    headline: Newsletter
-    title: Bleib in der Familie.
-    description: News zu PRINTED per E-Mail, ein paar Mal im Jahr. Kein Spam, Abmeldung mit einem Klick.
-    items:
-      - Als Erste wissen, wenn Tickets, Speaker und Termine feststehen
-      - Aufzeichnungen und Geschichten von vergangenen Events
-      - Aufrufe für Speaker, Workshops und Helfer
   - component: AppLandingSpeakers
     id: speakers
     headline: Vergangene Speaker

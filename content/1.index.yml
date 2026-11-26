@@ -91,6 +91,15 @@ blocks:
       icon: i-lucide-map-pin
       title: Location change
       text: We're announcing the new venue very soon. Follow us on social media or sign up for the newsletter to hear first.
+  - component: AppLandingNewsletter
+    id: newsletter
+    headline: Newsletter
+    title: Stay in the family.
+    description: News about PRINTED by e-mail, a few times a year. No spam, and you can unsubscribe with one click.
+    items:
+      - First to know about the new venue, tickets and speakers
+      - Recordings and stories from past events
+      - Calls for speakers, workshops and volunteers
   - component: AppLandingPillars
     headline: Learn. Network. Create.
     title: Three words. One feeling.
@@ -213,15 +222,6 @@ blocks:
             icon: i-lucide-calendar
             color: neutral
             variant: outline
-  - component: AppLandingNewsletter
-    id: newsletter
-    headline: Newsletter
-    title: Stay in the family.
-    description: News about PRINTED by e-mail, a few times a year. No spam, and you can unsubscribe with one click.
-    items:
-      - First to know when tickets, speakers and dates are out
-      - Recordings and stories from past events
-      - Calls for speakers, workshops and volunteers
   - component: AppLandingSpeakers
     id: speakers
     headline: Past speakers
