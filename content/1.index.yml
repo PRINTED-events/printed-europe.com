@@ -17,8 +17,11 @@ blocks:
       src: /family/hero.jpg
       alt: Speakers and attendees together on the PRINTED stage
     links:
-      - label: Save your seat
-        to: /tickets
+      - label: Tickets available soon
+        icon: i-lucide-ticket
+        disabled: true
+        color: neutral
+        variant: subtle
         size: xl
       - label: Watch the 2025 aftermovie
         to: /archive/pwc25#aftermovie
@@ -193,9 +196,11 @@ blocks:
           src: /family/pwc.jpg
           alt: Creators on stage at the PRINTED World Conference
         links:
-          - label: Get tickets
-            to: /tickets
+          - label: Tickets available soon
             icon: i-lucide-ticket
+            disabled: true
+            color: neutral
+            variant: subtle
       - meta: Rüdesheim am Rhein
         title: PRINTED Hub
         description: 'Two days in the Asbachgasse: workshops, talks, community showcase, board games and evenings with wine from the Rheingau. Thank you to everyone who made 2026 feel like home.'
@@ -272,8 +277,11 @@ blocks:
       src: /family/vine.jpg
       alt: Vineyards above Rüdesheim am Rhein
     links:
-      - label: Buy Tickets
-        to: /tickets
+      - label: Tickets available soon
+        icon: i-lucide-ticket
+        disabled: true
+        color: neutral
+        variant: subtle
         size: xl
       - label: Apply as Speaker
         to: /cfp

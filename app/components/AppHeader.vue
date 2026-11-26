@@ -78,16 +78,6 @@ const items = computed(() => [
       <AppLanguageSwitcher />
 
       <UButton
-        :aria-label="t('header.buyTicketsAria')"
-        class="lg:hidden"
-        color="neutral"
-        icon="i-lucide-ticket"
-        :title="t('header.buyTicketsAria')"
-        to="/tickets"
-        variant="ghost"
-      />
-
-      <UButton
         v-if="cfpOpen"
         class="hidden lg:inline-flex"
         color="primary"
@@ -98,10 +88,11 @@ const items = computed(() => [
 
       <UButton
         class="hidden lg:inline-flex"
-        color="primary"
-        :label="t('header.buyTickets')"
-        to="/tickets"
-        variant="solid"
+        color="neutral"
+        disabled
+        icon="i-lucide-ticket"
+        :label="t('header.ticketsSoon')"
+        variant="subtle"
       />
     </template>
 
@@ -117,9 +108,11 @@ const items = computed(() => [
       <UButton
         block
         class="mb-3"
-        color="primary"
-        :label="t('header.buyTickets')"
-        to="/tickets"
+        color="neutral"
+        disabled
+        icon="i-lucide-ticket"
+        :label="t('header.ticketsSoon')"
+        variant="subtle"
       />
 
       <UButton

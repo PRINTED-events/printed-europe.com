@@ -136,9 +136,8 @@
   "header": {
     "aboutPrintedEvents": "About Printed Events",
     "applyAsSpeaker": "Apply as Speaker",
-    "buyTickets": "Buy Tickets",
-    "buyTicketsAria": "Buy tickets",
-    "homeAria": "Home"
+    "homeAria": "Home",
+    "ticketsSoon": "Tickets available soon"
   },
   "landing": {
     "recordingPending": "Upload pending",
@@ -252,7 +251,7 @@
       "description": "Tickets for the PRINTED World Conference on 22 and 23 May 2027 are not on sale yet. Follow us on social media to hear first.",
       "title": "Ticket sales open soon"
     },
-    "description": "Purchase your ticket to join the conference.",
+    "description": "Tickets will be available soon.",
     "title": "Tickets"
   }
 }

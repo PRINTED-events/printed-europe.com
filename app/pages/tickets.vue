@@ -72,8 +72,6 @@ defineOgImageComponent('DefaultSatori', {
         :title="t('tickets.comingSoon.title')"
         variant="subtle"
       />
-
-      <AccessibilityNote />
     </UContainer>
   </template>
 </template>

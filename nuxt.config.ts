@@ -274,10 +274,11 @@ export default defineNuxtConfig({
   // reworked rundown on /screen2
   routeRules: {
     '/kiosk': { redirect: { to: '/screen2', statusCode: 302 } },
-    // Tickets are sold on ti.to. Every "buy tickets" button links to `/tickets`,
-    // so this is the one place to change the shop. Remove the rule to show the
-    // ticket plans from `content/tickets/` on the page again.
-    '/tickets': { redirect: { to: 'https://ti.to/printed-europe/printed-worldconference-2027', statusCode: 302 } },
+    // Ticket sales are paused until the new venue is announced: `/tickets`
+    // shows "Ticket sales open soon". To sell on ti.to again, add back
+    // '/tickets': { redirect: { to: '<ti.to shop URL>', statusCode: 302 } }
+    // and point the ticket buttons in `content/**/1.index.yml` and
+    // `AppHeader.vue` to `/tickets`.
   },
 
   site: { // for `@nuxtjs/seo`
@@ -299,8 +300,6 @@ export default defineNuxtConfig({
       '/embed/**',
       // `/kiosk` only redirects to `/screen2`.
       '/kiosk',
-      // `/tickets` only redirects to the ticket shop.
-      '/tickets',
       // `/talks` only redirects to `/schedule`, so it does not belong in the
       // sitemap - the individual talk pages below it do.
       '/talks',

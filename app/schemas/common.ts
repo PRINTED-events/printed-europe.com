@@ -59,10 +59,10 @@ export function createLinkSchema() {
       // @ts-expect-error `description` is custom and patched in `nuxt-studio`
       description: 'The label of the link.',
     }),
-    to: property(z.string().min(1)).editor({
+    to: property(z.string().min(1).optional()).editor({
       // @ts-expect-error `description` is custom and patched in `nuxt-studio`
       description: 'The URL to link to. Start with `https://` for external links. For internal links, start with '
-        + '`/` and do not paste the domain of your website in it.',
+        + '`/` and do not paste the domain of your website in it. Leave empty for a button that only shows a note.',
     }),
     icon: property(z.string().optional()).editor({
       input: 'icon',
@@ -75,6 +75,10 @@ export function createLinkSchema() {
     target: targetEnum.optional(),
     color: colorEnum.optional(),
     variant: variantEnum.optional(),
+    disabled: property(z.boolean().optional()).editor({
+      // @ts-expect-error `description` is custom and patched in `nuxt-studio`
+      description: 'Shows the button greyed out and not clickable, e.g. "Tickets available soon".',
+    }),
   })
 }
 
