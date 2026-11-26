@@ -1,8 +1,8 @@
 title: Start
-description: PRINTED Hub und die PRINTED World Conference sind das Zuhause der 3D-Druck-Community. Mach dich bereit für die PRINTED World Conference am 21. und 22. Mai 2027 in Leiden bei Amsterdam.
+description: PRINTED Hub und die PRINTED World Conference sind das Zuhause der 3D-Druck-Community. Mach dich bereit für die PRINTED World Conference am 21. und 22. Mai 2027.
 seo:
   title: Welcome to the family – PRINTED World Conference 2027
-  description: Get ready for the PRINTED World Conference on 21 and 22 May 2027 in Leiden near Amsterdam. Learn. Network. Create. – where the 3D printing community comes home.
+  description: Get ready for the PRINTED World Conference on 21 and 22 May 2027. Learn. Network. Create. – where the 3D printing community comes home.
 blocks:
   - component: AppLandingHeroFamily
     headline: Mach dich bereit für die PRINTED World Conference 2027
@@ -28,7 +28,7 @@ blocks:
         size: xl
     editions:
       - label: PRINTED World Conference
-        text: 21.–22. Mai 2027 · Leiden bei Amsterdam
+        text: 21.–22. Mai 2027 · Neue Location folgt
     badge:
       greeting: Hi, ich bin
       names:
@@ -53,7 +53,7 @@ blocks:
   - component: AppLandingCallout
     id: cfp
     headline: Call for Papers · offen bis 31. Januar 2027
-    title: Du hast etwas zu erzählen? Hol dir die Bühne in Leiden.
+    title: Du hast etwas zu erzählen? Hol dir die Bühne.
     description: Bewirb dich als Speaker für die PRINTED World Conference 2027. Maker, Creator, Designer und Unternehmen sind willkommen, mit oder ohne Sponsor.
     icon: i-lucide-mic-vocal
     until: '2027-02-01T00:00:00+01:00'
@@ -79,27 +79,15 @@ blocks:
   - component: AppLandingVenueArea
     id: location
     headline: Location
-    title: Scheltema Leiden
-    description: Die PRINTED World Conference 2027 findet im Scheltema Leiden statt, einer ehemaligen Wolldeckenfabrik an der Gracht im Zentrum von Leiden, in der Nähe von Amsterdam.
+    title: Neue Location folgt in Kürze
+    description: Die PRINTED World Conference 2027 zieht in eine neue Location. Wo genau, geben wir sehr zeitnah bekannt. Der Termin bleibt.
     items:
       - 21. und 22. Mai 2027
-      - Marktsteeg 1, 2312 CS Leiden, Niederlande
-    image:
-      src: /venues/scheltema-leiden.webp
-      alt: Scheltema Leiden bei Nacht, von der Gracht aus gesehen
-    links:
-      - label: Website der Location
-        to: https://www.scheltemaleiden.nl/
-        icon: i-lucide-external-link
-        target: _blank
-        color: neutral
-        variant: outline
-      - label: In Google Maps öffnen
-        to: https://www.google.com/maps/search/?api=1&query=Scheltema+Leiden%2C+Marktsteeg+1%2C+2312+CS+Leiden
-        icon: i-lucide-map-pin
-        target: _blank
-        color: neutral
-        variant: outline
+      - Location wird in Kürze bekannt gegeben
+    placeholder:
+      icon: i-lucide-map-pin
+      title: Location-Wechsel
+      text: Wir geben die neue Location sehr zeitnah bekannt. Folge uns auf Social Media oder melde dich für den Newsletter an, dann erfährst du es zuerst.
   - component: AppLandingPillars
     headline: Learn. Network. Create.
     title: Drei Worte. Ein Gefühl.
@@ -196,9 +184,9 @@ blocks:
     id: events
     headline: Printed Events
     title: Zwei Treffen. Eine Familie.
-    description: Ob du am Rhein oder in Leiden dabei bist – du erkennst die Gesichter wieder, das Lachen und das Gefühl, willkommen zu sein.
+    description: Ob du am Rhein oder bei der World Conference dabei bist – du erkennst die Gesichter wieder, das Lachen und das Gefühl, willkommen zu sein.
     items:
-      - meta: 21.–22. Mai 2027 · Leiden bei Amsterdam
+      - meta: 21.–22. Mai 2027 · Neue Location folgt
         title: PRINTED World Conference
         description: Die Familie wird international. Creators, Lehrende und Entwickler aus der ganzen Welt treffen sich zu Talks, Panels und Gesprächen, die weitergehen, lange nachdem das Bühnenlicht aus ist.
         image:

@@ -68,6 +68,14 @@ export const landingSchema = createBaseWithSeoSchema().extend({
         talksStage: z.string().optional(),
         image: createImageSchema().optional(),
         images: z.array(createImageSchema()).optional(),
+        placeholder: property(z.object({
+          icon: z.string().optional(),
+          title: z.string().optional(),
+          text: z.string().optional(),
+        }).optional()).editor({
+          // @ts-expect-error `description` is custom and patched in `nuxt-studio`
+          description: 'Shown instead of a photo, e.g. while the venue is not announced yet.',
+        }),
         logos: z.array(z.object({
           src: z.string().min(1),
           alt: z.string().optional(),

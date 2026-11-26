@@ -34,8 +34,8 @@ const seoMetadata = extractSeoMetadata(page.value)
 
 useSeoMeta({
   ...getSeoMetaBase(seoMetadata),
-  ogImage: '/og-welcome-to-the-family.jpg',
-  twitterImage: '/og-welcome-to-the-family.jpg',
+  ogImage: '/og-pwc-2027-venue-tba.jpg',
+  twitterImage: '/og-pwc-2027-venue-tba.jpg',
   twitterCard: 'summary_large_image',
 })
 </script>

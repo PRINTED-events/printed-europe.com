@@ -16,6 +16,11 @@ const props = defineProps<{
     src: string
     alt?: string
   }[]
+  placeholder?: {
+    icon?: string
+    title?: string
+    text?: string
+  }
   logos?: {
     src: string
     alt?: string
@@ -46,7 +51,7 @@ const uniqueTalks = computed(() => {
   })
 })
 
-const hasImage = computed(() => !!(props.image || props.images?.length))
+const hasImage = computed(() => !!(props.image || props.images?.length || props.placeholder))
 const effectiveOrientation = computed(() => hasImage.value ? 'horizontal' as const : 'vertical' as const)
 </script>
 
@@ -120,6 +125,23 @@ const effectiveOrientation = computed(() => hasImage.value ? 'horizontal' as con
         </UPageCard>
       </div>
     </template>
+
+    <div
+      v-if="placeholder && !image && !images?.length"
+      class="flex aspect-video w-full flex-col items-center justify-center gap-3
+        rounded-xl border-2 border-dashed border-default bg-elevated/50 p-8 text-center"
+    >
+      <UIcon
+        class="size-12 text-primary"
+        :name="placeholder.icon ?? 'i-lucide-map-pin'"
+      />
+      <p v-if="placeholder.title" class="text-lg font-semibold text-highlighted">
+        {{ placeholder.title }}
+      </p>
+      <p v-if="placeholder.text" class="max-w-sm text-sm text-muted">
+        {{ placeholder.text }}
+      </p>
+    </div>
 
     <div v-if="image || images?.length" class="flex flex-col gap-2">
       <NuxtImg
